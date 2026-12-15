@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specram-m"
+version = "1.0.0"
+description = "SpecRA-M: memory-policy transfer for compressing agentic LLM recommenders (AAAI-27)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Saman Forouzandeh" }, { name = "Kamal Berahmand" },
+  { name = "Lakpa Tamang" }, { name = "Mahdi Jalili" },
+]
+keywords = ["knowledge-distillation", "neural-tangent-kernel", "optimal-transport",
+            "llm", "recommender-systems", "agents"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+hf = ["transformers>=4.30"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/GITHUB_USER/specram-m"
+Issues = "https://github.com/GITHUB_USER/specram-m/issues"
+
+[tool.setuptools.packages.find]
+include = ["specram*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

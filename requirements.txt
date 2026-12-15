@@ -1,0 +1,4 @@
+torch>=2.0
+# optional:
+#   transformers>=4.30   # for specram.integrations.hf
+#   pytest>=7.0          # for the test-suite

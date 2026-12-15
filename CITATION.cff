@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "SpecRA-M: Memory-Policy Transfer for Compressing Agentic LLM Recommenders"
+authors:
+  - family-names: "Forouzandeh"
+    given-names: "Saman"
+  - family-names: "Berahmand"
+    given-names: "Kamal"
+  - family-names: "Tamang"
+    given-names: "Lakpa"
+  - family-names: "Jalili"
+    given-names: "Mahdi"
+version: 1.0.0
+license: MIT
+url: "https://github.com/GITHUB_USER/specram-m"
+preferred-citation:
+  type: conference-paper
+  title: "Distilling What an Agent Remembers: Memory-Policy Transfer for Compressing Agentic LLM Recommenders"
+  authors:
+    - family-names: "Forouzandeh"
+      given-names: "Saman"
+    - family-names: "Berahmand"
+      given-names: "Kamal"
+    - family-names: "Tamang"
+      given-names: "Lakpa"
+    - family-names: "Jalili"
+      given-names: "Mahdi"
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
